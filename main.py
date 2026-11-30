@@ -17,7 +17,7 @@ from models.schemas import AnalysisReport, DatasetProfile, DomainInference, Data
 load_dotenv()
 
 console = Console()
-MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 
 def _render_profile(p: DatasetProfile) -> None:
