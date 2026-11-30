@@ -4,7 +4,7 @@ A CLI tool that takes any CSV file and produces a full data analysis report — 
 
 No configuration needed. Works on any CSV.
 
-Built with Groq (Llama 3.3 70B), pandas, and Pydantic.
+Built with Groq (GPT-OSS 120B), pandas, and Pydantic.
 
 ## Architecture
 
@@ -136,7 +136,7 @@ Total: 3.0s
 
 | Component          | Tool                     |
 |--------------------|--------------------------|
-| LLM                | Groq API (Llama 3.3 70B) |
+| LLM                | Groq API (GPT-OSS 120B) |
 | Data profiling     | pandas + numpy           |
 | Data validation    | Pydantic v2              |
 | Terminal UI        | Rich                     |
